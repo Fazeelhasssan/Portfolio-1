@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors">
+
+<header class="bg-primary dark:bg-red-800 shadow-md">
+  <div class="max-w-6xl mx-auto px-4 py-4 flex flex-wrap justify-between items-center">
+    <div class="text-white font-bold text-2xl neon-hover">Portfolio</div>
+    <nav class="flex flex-wrap gap-4">
+      <a href="#about" class="nav-link text-white neon-hover font-semibold">About</a>
+      <a href="#skills" class="nav-link text-white neon-hover font-semibold">Skills</a>
+      <a href="#projects" class="nav-link text-white neon-hover font-semibold">Projects</a>
+      <a href="#contact" class="nav-link text-white neon-hover font-semibold">Contact</a>
+    </nav>
+    <button id="theme-toggle" class="ml-4 bg-accent dark:bg-gray-700 text-white px-4 py-2 rounded-lg transition neon-hover">Toggle Theme</button>
+  </div>
+</header>
+
+<section id="about" class="max-w-6xl mx-auto px-4 py-16 text-center">
+  <h1 class="text-5xl font-bold mb-8 text-primary dark:text-red-400 ">About Me</h1>
+  <img src="profile.jpg" alt="Profile Picture" class="w-40 h-40 rounded-full mx-auto mb-8 object-cover shadow-lg">
+  <p class="text-lg text-gray-700 dark:text-gray-300 max-w-2xl mx-auto leading-relaxed">My name is Muhammad Fazeel Hassan. I am a student of Computer Science at the University of Gujrat. My hobby is playing cricket. I enjoy learning new technologies and improving my development skills.</p>
+</section>
+
+<section id="skills" class="max-w-6xl mx-auto px-4 py-16 bg-gray-50 dark:bg-gray-800">
+  <h2 class="text-4xl font-bold mb-8 text-primary dark:text-red-400 text-center ">Skills</h2>
+  <ul class="grid grid-cols-2 md:grid-cols-4 gap-6">
+    <li class="box-hover bg-white dark:bg-gray-700 p-6 rounded-lg shadow text-center font-semibold text-lg transition neon-hover">HTML5</li>
+    <li class="box-hover bg-white dark:bg-gray-700 p-6 rounded-lg shadow text-center font-semibold text-lg transition neon-hover">CSS3</li>
+    <li class="box-hover bg-white dark:bg-gray-700 p-6 rounded-lg shadow text-center font-semibold text-lg transition neon-hover">JavaScript</li>
+    <li class="box-hover bg-white dark:bg-gray-700 p-6 rounded-lg shadow text-center font-semibold text-lg transition neon-hover">Bootstrap/Tailwind</li>
+  </ul>
+</section>
+
+<section id="projects" class="max-w-6xl mx-auto px-4 py-16">
+  <h2 class="text-4xl font-bold mb-12 text-primary dark:text-red-400 text-center">Projects</h2>
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+    <a href="https://github.com/Fazeelhasssan/Project-1" class="box-hover bg-white dark:bg-gray-700 p-6 rounded-lg shadow text-center font-semibold text-lg transition neon-hover" target="_blank">
+      <h3 class="text-xl font-bold mb-3 text-gray-900 dark:text-white ">Project 1 - Sample</h3>
+      <p class="text-gray-600 dark:text-gray-300 mb-4">Just click to get brief description.</p>
+    </a>
+    <a href="https://github.com/Fazeelhasssan/Project-2" class="box-hover bg-white dark:bg-gray-700 p-6 rounded-lg shadow text-center font-semibold text-lg transition neon-hover" target="_blank">
+      <h3 class="text-xl font-bold mb-3 text-gray-900 dark:text-white ">Project 2 - Sample</h3>
+      <p class="text-gray-600 dark:text-gray-300 mb-4"> Just click to get brief description.</p>
+    </a>
+    <a href="https://github.com/Fazeelhasssan/Project-3"  class="box-hover bg-white dark:bg-gray-700 p-6 rounded-lg shadow text-center font-semibold text-lg transition neon-hover" target="_blank">
+      <h3 class="text-xl font-bold mb-3 text-gray-900 dark:text-white ">Project 3 - Sample</h3>
+      <p class="text-gray-600 dark:text-gray-300 mb-4">Just click to get brief description.</p>
+    </a>
+  </div>
+</section>
+
+<section id="contact" class="max-w-6xl mx-auto px-4 py-16 bg-gray-50 dark:bg-gray-800">
+  <h2 class="text-4xl font-bold mb-8 text-primary dark:text-red-400 text-center ">Contact</h2>
+  <form class="max-w-md mx-auto space-y-4">
+    <input type="text" placeholder="Name" class="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-primary">
+    <input type="email" placeholder="Email" class="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-primary">
+    <textarea placeholder="Message" class="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-primary min-h-32"></textarea>
+    <button type="button" id="submit-btn" class="w-full bg-primary hover:bg-red-500 dark:bg-red-700 dark:hover:bg-red-800 text-white font-bold py-2 px-4 rounded-lg neon-hover transition">Submit</button>
+  </form>
+</section>
+
+<footer class="bg-gray-200 dark:bg-gray-800 py-8 text-center">
+  <p class="text-gray-700 dark:text-gray-300">GitHub Portfolio: <a href="https://github.com/Fazeelhasssan/MyPortfolio-assignment" class="text-primary dark:text-red-400 hover:underline font-semibold neon-hover">Click Here</a></p>
+</footer>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    darkMode: "class"
+  }
+</script>
+
+
+<script>
+  // Select the toggle button
+  const themeBtn = document.getElementById('theme-toggle');
+
+  // Apply saved theme on reload
+  if (localStorage.getItem('theme') === 'dark') {
+    document.documentElement.classList.add('dark'); 
+  }
+
+  // Toggle Dark/Light Mode
+  themeBtn.addEventListener('click', () => {
+    document.documentElement.classList.toggle('dark');
+
+    // Save theme
+    if (document.documentElement.classList.contains('dark')) {
+      localStorage.setItem('theme', 'dark');
+    } else {
+      localStorage.setItem('theme', 'light');
+    }
+  });
+
+  // Smooth scrolling
+  document.querySelectorAll('nav a').forEach(link => {
+    link.addEventListener('click', e => {
+      e.preventDefault();
+      document.querySelector(link.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+</script>
+
+</body>
+</html>
